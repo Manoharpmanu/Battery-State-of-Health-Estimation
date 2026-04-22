@@ -1,0 +1,24 @@
+# Battery SOH Estimation using MATLAB
+
+This project focuses on estimating the State of Health (SOH) of a battery using the capacity fade method.
+
+## Key Concepts:
+- State of Health (SOH) estimation
+- Capacity degradation over charge-discharge cycles
+- Battery aging analysis
+
+## Methodology:
+- Calculated capacity fade over cycle number
+- Plotted Capacity vs Cycle Number
+- Estimated SOH (%) over time
+
+## Tools Used:
+- MATLAB
+
+## Output:
+- Graph: Capacity vs Cycle Number
+- Graph: SOH (%) vs Time
+
+## Applications:
+- Battery health monitoring in electric vehicles
+- Predictive maintenance of battery systems
